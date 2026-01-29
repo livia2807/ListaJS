@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>projeto27jan</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+
+    <!-- Exercicio exemplo -->
+    <h1 id="titulo" onclick="alteraTexto()">Convertor de temperatura</h1>
+
+
+    <!-- Exercicio 1 -->
+     <h1>Exercicio1</h1>
+     <input type="text"  id="NomeUser" placeholder="Digite seu nome">
+    <button id="enviar" onclick="Username()">Enviar</button>
+    <p id="FinalName"></p>
+
+
+
+    <!-- Exercicio 2 -->
+     <h1>Exercicio2</h1>
+     <input type="text" id="Valor1" placeholder="Digite o valor 1">
+     <input type="text" id="Valor2" placeholder="Digite o valor 2">
+     <button id="envio" onclick="Calculo()">Enviar</button>
+     <p id="Resultado"></p>
+
+
+        <!-- Exercicio 3 -->
+     <h1>Exercicio3</h1>
+    <input class="input" type="text" id="temp" placeholder="Digite a temperatura">
+    
+    <button class="button" id="conversao" onclick="converterTemp()">Enviar</button>
+    
+    <p id="resultado"></p>
+
+    <!-- Desafio -->
+     <h1>Desafio</h1>
+     <h1 id="cont">0</h1>
+    <div class="groupB">
+        <button onclick="decrementar()">Decrementar</button>
+        <button onclick="reset()">Resetar</button>
+        <button onclick="incrementar()">Incrementar</button>
+    </div>
+
+    <!-- Exercicio 5 -->
+     <h1>Exercicio5</h1>
+     <input type="text" id="nota1" placeholder="Digite 1º nota">
+     <input type="text" id="nota2" placeholder="Digite 2º nota">
+     <input type="text" id="nota3" placeholder="Digite 3º nota">
+     <button id="Mandar" onclick="media()">Enviar</button>
+     <p id="final"></p>
+
+
+    <!-- Exercicio 6 -->
+     <h1>Exercicio6 </h1>
+      <input type="number" id="reais" placeholder="Valor em Reais (R$)"><br><br>
+    <input type="number" id="cotacao" placeholder="Cotação do Dólar"><br><br>
+
+    <button onclick="converter()">Converter</button>
+
+    <p id="cot"></p>
+    
+    <!-- Exercicio 7 -->
+     <h1>Exercicio7</h1>
+     <input type="text" id="altura">
+
+     <input type="text" id="base">
+     
+     <button id="calcular" onclick="CalcularArea()" class="botao">Calcular</button>
+     
+     <p id="result"></p>
+
+     <!-- Exercicio 8 -->
+      <h1>Exercicio8</h1>
+    <input type="number" id="anoatual" placeholder="Ano atual"><br><br>
+    <input type="number" id="anonasc" placeholder="Ano de nascimento"><br><br>
+
+    <button onclick="ano()">Calcular</button>
+    <p id="RT"></p>
+
+    
+     
+     <script src="js/script.js"></script>
+</body>
+</html>
